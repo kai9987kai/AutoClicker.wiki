@@ -1,5 +1,6 @@
 Welcome to the AutoClicker wiki!
 It spams clicks on the selected Coordinates. Python Modules needed: pyautogui
+#
 Project links:
 # 
 [Help/Tutorial page](https://autoclicker.webstarts.com/)

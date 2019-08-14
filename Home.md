@@ -19,6 +19,12 @@ pywin32
 
 [Download](https://pypi.org/project/pywin32/)
 
+
+win10toast
+
+[Download](https://pypi.org/project/win10toast/)
+
+
 # Contact info:
 
 EMAIL1: kai9987kai@Gmail.com

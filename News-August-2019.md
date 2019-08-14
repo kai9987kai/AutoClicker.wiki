@@ -15,6 +15,6 @@ Unfortunately the installers for the previous builds have stoped working because
 * Changing background color to a better grey because on some screens it looks pink 
 
 
-* Adding donation page
+
 # When to expect the update
 As the update is made code will be released but it will not be finished for a while

@@ -1,7 +1,7 @@
 # News June 2020
-* 8.0 is one of the most important updates since I started the Auto Clicker Project.  
+* V6.0 is one of the most important updates since I started the Auto Clicker Project.  
 
-# New in V8.0
+# New in V6.0
 
  
 * A Feedback Page

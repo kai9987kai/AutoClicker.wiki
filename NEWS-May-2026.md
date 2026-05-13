@@ -1,0 +1,1 @@
+AutoClicker V10.1 is now in the release section [download now](https://github.com/kai9987kai/AutoClicker/releases/tag/V10.1)
